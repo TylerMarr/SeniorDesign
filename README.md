@@ -118,23 +118,23 @@ All of these actions are what SHOULD happen, but all of my checks have been simu
 
 # Week 11: 11/2
 ## What did I do?
-This week was rough. 
+This week was rough. The parts still aren't here. This is EXTREMELY frustrating if I'm being honest. I purposefully planned a one week buffer period for any delays but I did not account for two, so we are very behind. Besides that, I worked with Rayan to prepare the progress demo and worked by myself to finish the Individual Progress Report.
 ## Progress Demo
-blah
+The progress demo was essentially the same thing as our breadboard demo from a month ago, which is very embarassing since it looks like we haven't been trying at all. Truth is, we have been working on the software and physical design of the pad separately, but that is hard to show during a demo. Rayan has been working on the 3D print design for the force-spreading pucks for the pad, so I know we are both still focused on this project. Our TA said that the professor didn't dock too many points, just that we need to make sure we have our PCB fully built before the mock demo. That's fair, I just wish we had more to show during the actual update with the professor. The parts should arrive this weekend, so we will get to assembling and testing some time next week. 
 ## Individual Progress Report
-blah
+I wrote the 15-ish page individual progress report, outlining the software changes that I made last week, as well as the TA feedback we got from the breadboard demo. Also, I went over each subsystem's KiCAD schematic and what I imagine it running like.
 
 # Week 12: 11/9
 ## What did I do?
-blah
+We began our assembly and testing!!!!! Finally! I took care of 100% of the soldering for our board. I used the stencil from PCBWay to apply the paste, but I learned from trial and error tht the squeegee provided in the lab is HORRIBLE at applying the solder paste to the board. It's too large and clunky, and the end of it is a block rather than a thin line, so getting an even distribution over the entire board is nearly impossible. I had the idea to use a smaller sheet of plastic, and Rayan lended me his train card from Spain (or maybe Mexico, I can't recall) and I used that to spread the paste over the board; it worked perfectly my first try! I carefully aligned all of the pieces and sent them through the oven, being very careful not to knock any loose on my way out of the soldering room. However, my job was not finished, as I came in the next day to solder on an inductor, resistor, and one last PCB that were missing from the first shipment. Luckily we got them from the eshop downstairs so it was very easy to replace. I had to hand solder these, with the help of a random TA whose name I don't remember, but it consisted of soldering non-surface mount parts onto surface mount pads using normal wire. Very frustrating but I got it to work in the end. We plugged in our USB to the receptacle and hoped to see blinking LED's but sadly we did not. After some initial worry, I figured out that one of the USB-C receptacle pins did not get enough solder in it's through hole and thus was not making contact. After melting the existing solder off with a heat gun and applying some more, we tested again and the LEDs turned on. So our board has life! That made me incredibly happy. Sadly, waiting for the replacement pieces meant that we were not able to run any official tests just yet, but next week we should be good to go!
 ## Team Contract Assessment
-blah
+I'm happy with my partnership, we are doing good work and adapting well to the horrible unfortunate delays we are receiving.
 
 # Week 13: 11/16
 ## What did I do?
-blah
+We printed more pucks for our pad and I made sure the alerts appeared correctly over Bluetooth for our mock demo later this week. Rayan was meant to assemble the complete pad before the mock demo but it took much longer than expected so we decided to leave it for after Thanksgiving, since we will have monday-thursday to prep for our friday final demo slot. Because the final pad was not made, I was unable to perform the tests I needed, so we are doing them the week of the demo. That is very worrisome for me, but I don't foresee any issues with the extension from 1 sensor to 16, and we know that 1 sensor works just fine, so as long as the physical pad is made correctly, we should be good! I'm trying to remain hopeful but it gets hard at times.
 ## Mock Demo
-blah
+We showed an example of one sensor accruately feeding pressure info to the PCB, and the MCU sending pressure alerts over Bluetooth. I used an app called nRF Connect to receive the Bluetooth signal, but the UI looks super ugly and so our TA recommended we use a dedicated webpage to host the user-side of our design. I figured that wouldn't be too much of a hassle so I said I'd get right on that. 
 
 # Week 14: 11/23
 ## What did I do?
@@ -143,7 +143,19 @@ Thanksgiving break! I worked on the slides for the mock presentation since we ar
 # Week 15: 11/30
 ## What did I do?
 blah
+## Mock Presentation
+blah
+## Final Demo
+blah
 
 # Week 16: 12/7
 ## What did I do?
+blah
+## Final Presentation
+blah
+## Final Report
+blah
+## Lab Notebook
+blah
+## Lab Checkout
 blah
