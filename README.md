@@ -21,7 +21,7 @@ The problem we were focused on solving was to prevent pressure-related injuries 
 This was a solo assignment, I followed the assignment tutorial to use KiCAD and design a motor driver circuit, complete with USB connectivity, I/O pins, and an MCU. The assignment failed to mention that you cannot use the newest version of KiCAD or else it wouldn't work, so I had to downgrade it after the fact and wasted a good amount of time. It's chill though.
 
 # Week 4: 9/14
-## What did we do?
+## What did I do?
 The primary time sink this week was the soldering assignment, we could not get our board's MCU to function properly to save our lives. There was always a short no matter how many times we applied the paste through the stencil and baked it, it took many hours but we got it eventually. We also sat down together and finished the project proposal rather quickly. We already knew what we wanted from the request for approval so this was no challenge for us. 
 ## Soldering Assignment
 This assignment had us take the default PCB from the course staff and affix all of the components on it using the provided stencil and solder paste. The MCU's pins were very small and proved difficult for us but we managed after 8 or so hours. Then, we used the ST-link to flash some given C code and monitored the output in the serial monitor. We demo'd to our TA and went home happy. 
@@ -31,7 +31,7 @@ We broke our initial idea into some sub-systems to be expanded on in our design 
 We also decided that for maximum comfort and reliable pressure readings, we would use a hard plastic sheet to affix the sensors in place and a soft layer of foam above the sensors to both protect the circuitry and prevent the patient from being poked and prodded. We would also use bluetooth from our MCU to generate the alert to the nursing staff in charge of the patient. My partner made a nice block diagram too but I can't take credit for that, just know that we planned out the subsystems as follows: Power, Alarm, MCU, Sensing, and Analog Acquisition. Power is in charge of housing our Li-Ion battery, charger, and voltage regulator (need 3.3V for MCU and sensors). Alarm would generate the bluetooth signal using either a built-in antenna from our MCU or an external one. Sensing would provide the control signals for the AND gates for each sensor. Analog Acquisition is in charge of wiring the row/column excitation for our matrix of sensors, as well as the op-amp and ADC (external or internal, not decided yet) recommended by the data sheet of the FSR we wanted to use. FSRs, or Force Sensing Resistors, are the part we chose to actually read the pressure inside the pad, datasheet here: https://cdn.sparkfun.com/datasheets/Sensors/ForceFlex/2010-10-26-DataSheet-FSR400-Layout2.pdf. Finally, MCU would tell the sensing subsystem which signals to generate and know which variable to store each reading into to create a map of the sensor readings, then compare it against our set thresholds for how much pressure is too much and how much time is too much time until we genreate an alert. 
 
 # Week 5: 9/21
-## What did we do?
+## What did I do?
 We had a discussion on the project details and ironed out our team contract. For the project, we continued brainstorming on how to eliminate ghost currents in our sensor matrix. We decided the best way to stop other sensors from messing up another's reading while still limiting the number of wires we would need to connect to the pad from our PCB was to individually drive each sensors but have the readings come through one main bus instead of individual wires. My teammate had a really nice picture for it but it's not mine so I won't take credit. Basically, we cut down the number of regions from 3 to 2, settling on the Lower Back and Hips since those two were cited as the most prone to pressure related injuries. Then, we would have 16 wires for the positive end (theoretically the positive end, the FSRs are not polarized) of each FSR and one large wire for the reading. Then, by only powering one at a time, we can ensure the reading at each sensor is as accurate as possible. The updated visual aid for this is as follows:
 <img width="553" height="352" alt="image" src="https://github.com/user-attachments/assets/79ca6c1a-d4dd-4093-873f-00c451ecb788" />
 
@@ -39,7 +39,7 @@ We had a discussion on the project details and ironed out our team contract. For
 Being a group of two, making the team contract was pretty easy. Usually in a group of three, one of the members will not be as involved or try to skate by without doing much work. Having two makes this impossible, since any work would likely be done together at the same time. There is not much sense in splitting up when there's only two people's schedule to plan around. While writing the team contract, we said we'd meet up to do all work and only make decisions by complete agreement between us. Any conflict would be resolved with the help of our TA during the weekly meeting. Additionally, we agreed we would both attend every TA meeting and be as honest and prompt as possible when it came to difficulties in any individual work we decided to do later down the line. 
 
 # Week 6: 9/28
-## What did we do?
+## What did I do?
 This week was all about the design document and prepping for the design review. That was about it.
 ## Design Document
 We sat in lab and created the entire design document together. The division of labor was split as follows: I took the problem, solution, visual aid, high-level requirements, physical design, cost analysis, schedule, ethics, and citations, while Rayan took on the tolerance analysis, block diagram, and the functional overview/requirements of each block in the diagram. I thought this was fair, since we had previously discussed all of the information to be put in the block diagram and corresponding explanation but would still take a while to write out, while my parts aren't as technically extensive but much more time consuming to outline. I already put the visual aid in last week's update since we used the same one, but I also made a diagram of the FSR itself as well as the physical dimensions we planned to follow to create the physical pad: 
@@ -77,7 +77,7 @@ We decided to use the FSR400 short-tail since the other versions were more expen
 - Pillow cases, 1x, $8.99 : https://www.amazon.com/Bedsure-Grey-Pillowcase-Set-Microfiber/dp/B07PJ4YCL4/ref=sr_1_2_sspa?channelId=500&clpRedir=Y&dib=eyJ2IjoiMSJ9.hxZSSh6F69dAWsrSXyh3KRGZwzjUI2WMDNQ6U1tROVfV-055EW5iC7A1N1iuSfC7NJE4Nf7nhcC9gasGCAJzm8rPPLSyqJzQRRVBmsBwEvI1oaaMiKDkv-mzlTXfkM8z91AbKSBrJVSjsfcoP4HKYd_rQazYXmQfWSpuXMJRjeqOG5oq6xoaD3DNLHhFSjGlVYNop9xJc1GOmUXqnPVrTJAciAngV7zQEPhGEHqO5bWvLwJVeH4Yezkd9x0D59sjRUrKkftE3nvUw71CodibxKjqcdS3MQeRN7F4mO3WInM.nUO71TGpFNlP6AHJcy_KsUcAsRcHrjwmoMP0tbKofjE&dib_tag=se&keywords=pillowcases&plpRedirect=mhFallback&qid=1790986167&sr=8-2-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1
 
 # Week 7: 10/5
-## What did we do?
+## What did I do?
 We prepped our presentation strategy for the design review and I did a lot of work on starting and finishing our PCB design for the 2nd round order.
 ## Design Review
 The presentation went pretty well. The professor didn't have any questions for us, same with our TA. We had a bit of a mix-up with the room number so we lost points on professionalism for sure, but our design itself was perfect! Some of the peer reviewers had questions on why we chose Bluetooth instead of WiFi for our alerting, I guess I can look into that but I think we initially ruled that out because it would take more power? I can double check that but we will likely stick with Bluetooth. Seems easier to me. 
@@ -86,7 +86,7 @@ This took a while. Our systems has 6 subsystems, Power, MCU, USB, Analog Acquisi
 <img width="236" height="217" alt="image" src="https://github.com/user-attachments/assets/975da189-c06f-471c-bda7-a8f1dda9b375" />
 
 # Week 8: 10/12
-## What did we do?
+## What did I do?
 We had our breadboard demo on Tuesday and the head TA ripped into us for having too simple of a project. Our main TA made sure to tell us afterwards that that guy was tripping! We have been getting A's on all progress checks so it would be weird if suddenly for this one it was not good enough for the class. Still, we decided to add some complexity to our project to show that we cared.
 ## Breadboard Demo
 Our demo was prepared by Rayan, basically we made the measurement circuit from the previous week's journal entry and used an FSR we ordered to show how we would get readings from our circuit, just to prove that using the sensors were possible at all. It went pretty well, but when I showed the head TA our PCB schematic for what the final product would look like, he said it was much too simple and that even if it all goes right, he would give us a D. I thought that was ridiculous, since we've been getting A's on all proposals and design reviews and everything before this, but our TA was nice and put our minds at ease that our project was good and to just keep working. Still, we wanted to add some improvements to make it more complex, so we brainstormed and decided on including temperature and humidity readings into our pressure "diagnosis" and how it influences when an alarm is triggered, as well as a test resistor circuit to provide a self-diagnosis test for the MCU to run to ensure the Analog Acquisition subsystem is functioning, and a Li-Ion battery compatability to our Power subsystem. All of this will be covered in the 3rd Round PCB Order section.
@@ -101,41 +101,49 @@ Next up is the Analog Acquisition subsystem, I added a switch that activates fro
 Lastly, here is what the MCU looks like, although all that's changed since last week is the GPIO's I already mentioned: <img width="783" height="667" alt="image" src="https://github.com/user-attachments/assets/1cfa10ad-2cad-45eb-bd45-f0e3532eefc8" />
 
 # Week 9: 10/19
-## What did we do?
-blah
+## What did I do?
+We were meant to be working on transitioning from the breadboard to the PCB during this time, but our PCB shipment still has not arrived and the my.ece shipment that Rayan ordered also got delayed. As such, I did not do anything this week, since I figure we will be able to work on the PCB next week at the new delivery date for our parts.
 
 # Week 10: 10/26
-## What did we do?
-blah
+## What did I do?
+Similar to last week, the parts got delayed. The PCB came on friday but we still have no microcontroller, muxes, or half of our sensors. I was able to do some preliminary testing on the sensor to get a better of idea of the voltage readings I could expect from the final product. In any case, I was uncomfortable NOT doing any work this week, so I began with the firmware. It selects which sensor is measured, retrieves the digitized value, decides whether a patient is at risk, and reports to the caregiver. The firmware is written in the Arduino IDE and divided into modules for sensor selection, ADC control, alert logic, temperature sensing, and BLE communication, so each function can be tested separately. 
+
+To measure pressure, the MCU drives three shared address lines and two enable lines, one per multiplexer, so that exactly one of the 16 force sensing resistors is connected to the signal path at a time. After a short settling delay, it reads the ADC through a three-wire serial interface, which it implements in software. The MCU pulses the conversion-start line, waits for the ADC to signal completion, and then clocks out the 16-bit result one bit at a time. Both multiplexers are disabled after every read, which leaves the signal path in a known idle state. In normal operation, the MCU repeats this for every sensor twice per second. 
+
+The MCU converts these readings into alerts using a timer for each sensor. A sensor's timer starts when it’s reading first rises above the pressure threshold of 45,000 counts, about 69 % of the ADC's full scale. The timer resets if the reading drops below the threshold at any point. If a reading stays above the threshold for 5 s, the MCU latches an alert that records the region and sensor number. The alert logic is kept separate from the Bluetooth code, so the alert state does not depend on whether a phone is connected. Once an alert is latched, the MCU raises no further alerts until the caregiver acknowledges it. If no device is connected when an alert is latched, it retries until a connection is made. 
+
+The MCU also communicates with the caregiver. Its BLE radio advertises a custom service with separate characteristics for pressure alerts, temperatures, and the test resistor result. The caregiver dashboard receives alerts and updates as notifications and returns an acknowledgment by writing a command to the MCU. Because that write arrives in the Bluetooth task, the callback only sets a flag, and the main loop clears the alert and restarts all sensor timers so any pressure that persists starts a new count. The temperature sensors on a shared I2C bus supply near-skin temperature for the lower back and hip regions, and the MCU forwards both readings every 2 s. The MCU also runs the built-in self-check in the form of the test resistor module every 60 s: it disconnects the sensors, switches a known resistor divider into the signal path, and compares the ADC output to the expected midscale value, which tells it whether the buffer and ADC are still working. The result is sent to the dashboard with the other data. The dashboard itself displays the temperature in each region, the reading from the test resistor check, and features a map of the pad showing accurate pad locations. When an alert is generated and sent to the dashboard, it flashes a red alarm on the screen and plays a noise through the device’s speakers, as well as highlighting on the map which sensor is being alerted. The event log prints the time and location of the alert in case the caregiver needs that information to make a more informed treatment plan.  
+
+All of these actions are what SHOULD happen, but all of my checks have been simulated (sending fake data via Bluetooth works, for example, but I don't have real data to send yet). Actual testing will come before the final demo.
 
 # Week 11: 11/2
-## What did we do?
-blah
+## What did I do?
+This week was rough. 
 ## Progress Demo
 blah
 ## Individual Progress Report
 blah
 
 # Week 12: 11/9
-## What did we do?
+## What did I do?
 blah
 ## Team Contract Assessment
 blah
 
 # Week 13: 11/16
-## What did we do?
+## What did I do?
 blah
 ## Mock Demo
 blah
 
 # Week 14: 11/23
-## What did we do?
+## What did I do?
 Thanksgiving break! I worked on the slides for the mock presentation since we are scheduled to give them the monday we get back from break. 
 
 # Week 15: 11/30
-## What did we do?
+## What did I do?
 blah
 
 # Week 16: 12/7
-## What did we do?
+## What did I do?
 blah
